@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D.El.Ed job portal process guide and maps</title>
+<meta name="claude:search" content="A detailed white-page guide to a proposed job portal for D.El.Ed students in Uttar Pradesh. Explains the portal's purpose, users and modules, a glossary of terms like SRS, UAT and GO, and every step of five process flows: building the portal, the student journey, the employer journey, DIET verification and placement drives, and admin and grievances.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#0b0d0f;--mute:#4a535b;--line:#c9d0d6;--red:#e8251a;--panel:#eef2f5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.1;margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
+p,li{max-width:70ch}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 8px}
+th{text-align:left;background:var(--panel);font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:700;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<style>
+.mapbox{margin:14px 0 6px;--panel:#d5dbe0;--l1:#f3f6f8;--l2:#e9eef2;--line:#b3bcc4}
+.mapwrap{position:relative;left:50%;width:min(1200px,100vw - 40px);transform:translateX(-50%)}
+.maplabel{font-weight:600;color:var(--mute);font-size:14px;margin:18px 0 0}
+.map{position:relative;display:grid;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.lane{grid-column:1;padding:10px 12px;font-weight:600;font-size:14px;background:var(--panel);border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;left:0;z-index:3}
+.cell{border-bottom:1px solid var(--line);min-height:92px}
+.row-a{background:var(--l1)}.row-b{background:var(--l2)}
+.step{position:relative;z-index:2;margin:8px 5px;align-self:center;background:#fff;border:1.5px solid var(--ink);border-radius:8px;padding:8px 9px;font-size:14px;font-weight:600;line-height:1.3}
+.step .n{display:inline-grid;place-items:center;width:21px;height:21px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;font-weight:700;margin-right:5px;vertical-align:-1px}
+.step.dec{border-color:var(--red);border-width:2px}
+.step.dec .n{background:var(--red)}
+.step .no{display:block;margin-top:4px;font-size:13px;color:var(--red);font-weight:600}
+.step.end{background:var(--ink);color:#fff}.step.end .n{background:var(--red)}
+svg.links{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:visible}
+svg.links path{fill:none;stroke:var(--ink);stroke-width:1.5}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:40px 0 24px;border-bottom:4px solid var(--ink)}
+header h1{font-size:clamp(30px,4.6vw,44px)}
+header .lead{font-size:18px;margin:14px 0 0}
+.box{border-left:4px solid var(--red);background:var(--panel);padding:14px 18px;margin:20px 0 0}
+.box p{margin:4px 0}
+nav{background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:5}
+nav .scroll{display:flex;gap:4px;padding:6px 0;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:6px}
+nav a:hover,nav a:focus-visible{background:var(--panel);outline:2px solid var(--red);outline-offset:-2px}
+@media(min-width:900px){nav{position:sticky;top:0}}
+</style>
+<header><div class="wrap">
+<h1>D.El.Ed job portal for Uttar Pradesh: how it works, step by step</h1>
+<p class="lead">A government-backed portal where verified D.El.Ed students meet verified employers, and SCERT can see where its graduates get placed.</p>
+<div class="box">
+<p><strong>What the department needs to do first:</strong> issue the approval and data-sharing orders, name a nodal officer, and sign off the SRS. Everything Technosys builds depends on these three.</p>
+<p><strong>What makes this portal different from a job board:</strong> student profiles are verified by DIETs, and employers are verified through UDISE+ or their registration IDs.</p>
+</div>
+</div></header>
+<nav aria-label="Sections"><div class="wrap scroll">
+<a href="#overview">Overview</a><a href="#glossary">Key terms</a><a href="#build">1. Building</a><a href="#student">2. Student</a><a href="#employer">3. Employer</a><a href="#diet">4. DIET</a><a href="#admin">5. Admin</a><a href="#controls">Controls</a>
+</div></nav>
+
+<style>
+section{padding:34px 0 10px}
+section h2{font-size:clamp(24px,3.2vw,30px);margin-bottom:10px}
+section h3{font-size:19px;margin:22px 0 4px}
+.who{color:var(--mute);font-size:15px;margin:0 0 6px}
+</style>
+<main class="wrap">
+
+<section id="overview">
+<h2>The portal brings students, employers, DIETs and SCERT onto one verified system</h2>
+<p>D.El.Ed graduates mostly find work through word of mouth, coaching networks and WhatsApp groups. Schools hire informally, and nobody knows how many graduates find jobs. The portal fixes three things: students get trustworthy job listings, employers get candidates whose qualifications are already checked, and the state gets placement data by DIET, college and district.</p>
+<h3>Users and what each one gets</h3>
+<table class="stack"><thead><tr><th>User</th><th>What they do on the portal</th></tr></thead><tbody>
+<tr><td>Student</td><td>Logs in, builds a verified profile, gets job alerts, applies and tracks applications, confirms joining.</td></tr>
+<tr><td>Employer</td><td>Private schools, NGOs, edtech firms and Balvatika/ECCE operators register, get verified, post jobs, shortlist and record hires.</td></tr>
+<tr><td>DIET / college nodal</td><td>Verifies their students' profiles, runs placement drives and tracks their own placement rate.</td></tr>
+<tr><td>District officer</td><td>Approves employers in the district and investigates complaints against them.</td></tr>
+<tr><td>SCERT admin</td><td>Manages master data, moderates job posts, handles escalations and reviews state-level placement data.</td></tr>
+</tbody></table>
+<h3>Modules in release 1</h3>
+<table class="stack"><thead><tr><th>Module</th><th>What it covers</th></tr></thead><tbody>
+<tr><td>Login & profile</td><td>Enrolment number plus mobile OTP; profile auto-filled from the student master; consent screen.</td></tr>
+<tr><td>Verification</td><td>DIET queue for student profiles; UDISE+/ID check and district approval for employers.</td></tr>
+<tr><td>Jobs</td><td>Posting with mandatory salary range, moderation, search, filters and one-click apply.</td></tr>
+<tr><td>Applications</td><td>Status tracking from applied to joined, for both student and employer.</td></tr>
+<tr><td>Alerts</td><td>SMS and WhatsApp for new matching jobs, interview calls, status changes and approvals.</td></tr>
+<tr><td>Grievances</td><td>Report a job or employer, ticket ID, assignment, resolution and closure.</td></tr>
+<tr><td>Dashboards</td><td>Placement views for DIETs, districts and the state.</td></tr>
+</tbody></table>
+</section>
+
+<section id="glossary">
+<h2>Key terms used in the maps</h2>
+<table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>GO</td><td>Government Order. The formal instruction from the department that authorises the portal and tells DIETs, districts and other offices what to do.</td></tr>
+<tr><td>MoU / data sharing</td><td>A written agreement that lets the portal use data held by another office: the D.El.Ed student and result records, UDISE+ school data and, if possible, TET results.</td></tr>
+<tr><td>Work order</td><td>The contract with Technosys: scope, deliverables, payment milestones, code and data ownership, and maintenance terms.</td></tr>
+<tr><td>SRS</td><td>Software Requirements Specification. Technosys's document describing everything the portal will do: user roles, every screen and field, business rules, integrations, reports, and non-functional needs such as Hindi, security, mobile use and load.</td></tr>
+<tr><td>SRS sign-off</td><td>The department's formal approval of the SRS. From then on it is the agreed scope: Technosys builds against it, testing checks against it, and anything new becomes a change request with its own cost and time.</td></tr>
+<tr><td>UAT</td><td>User Acceptance Testing. Real users (DIET staff, students, a few schools) test the finished build against the SRS before it goes live.</td></tr>
+<tr><td>Security audit</td><td>A check by a CERT-In empanelled auditor. Government sites need its "safe to host" certificate before hosting.</td></tr>
+<tr><td>NIC / SDC</td><td>National Informatics Centre and the UP State Data Centre: the government hosting options. NIC also issues the .gov.in domain.</td></tr>
+<tr><td>UDISE+</td><td>The national school database. Each school has a unique UDISE code, which the portal uses to confirm a school is real.</td></tr>
+<tr><td>DPDP Act</td><td>Digital Personal Data Protection Act, 2023. It requires clear consent, collecting only the data needed, and a way to correct or delete it.</td></tr>
+<tr><td>O&M</td><td>Operations and maintenance after launch: fixes, updates, monitoring and data refresh.</td></tr>
+<tr><td>MIS</td><td>Management Information System report: the regular summary sent to the department.</td></tr>
+</tbody></table>
+</section>
+
+<section id="build"><h2>1. Building the portal: twelve steps from approval to maintenance</h2>
+<p class="who">Actors: SCERT / department, Technosys, DIETs, auditor and NIC / SDC</p>
+<p class="maplabel">Process map</p><div class="mapbox" data-f="build"></div>
+<p class="maplabel">Step details</p>
+<table class="stack"><thead><tr><th>Step</th><th>Who</th><th>What happens</th><th>Output</th></tr></thead><tbody>
+<tr><td>1. Approval & GO</td><td>Department</td><td>The department approves the idea, names an owner (ideally SCERT) and a nodal officer, and issues a GO.</td><td>Signed GO; named nodal officer</td></tr>
+<tr><td>2. Data MoUs & work order</td><td>Department</td><td>Agreements to use student records, UDISE+ and TET data. Work order issued to Technosys with clear ownership and maintenance terms.</td><td>Data access confirmed; signed contract</td></tr>
+<tr><td>3. Discovery</td><td>Technosys</td><td>Talks to students, DIET staff, private schools and NGOs to see how hiring happens today and what each needs.</td><td>Short findings note; list of requirements</td></tr>
+<tr><td>4. SRS & design</td><td>Technosys</td><td>Writes the SRS and makes Hindi-first wireframes and a clickable prototype of the main screens.</td><td>Draft SRS; prototype</td></tr>
+<tr><td>5. SRS sign-off</td><td>Department</td><td>Nodal officer or committee reviews the SRS and prototype. If changes are needed it goes back to step 4. Once approved, scope is frozen for release 1.</td><td>Signed SRS (the agreed baseline)</td></tr>
+<tr><td>6. Build & data load</td><td>Technosys</td><td>Builds in short cycles: login and profiles, employer onboarding, jobs and applications, dashboards, alerts. Loads and cleans the master data.</td><td>Working portal on a test server</td></tr>
+<tr><td>7. Testing & UAT</td><td>DIETs</td><td>Technosys tests internally, then two or three DIETs run real tasks. Failures go back to step 6.</td><td>UAT sign-off</td></tr>
+<tr><td>8. Security audit</td><td>Auditor</td><td>A CERT-In empanelled auditor tests for security gaps. Issues go back to step 6 and are re-audited.</td><td>Safe-to-host certificate</td></tr>
+<tr><td>9. Hosting & domain</td><td>NIC / SDC</td><td>Portal set up on government hosting with a .gov.in domain, SSL, backups and monitoring.</td><td>Live production environment</td></tr>
+<tr><td>10. Pilot districts</td><td>DIETs</td><td>Portal runs for real in a few districts. Their DIETs onboard students; employers are invited. Issues are fixed.</td><td>Pilot report and fixes</td></tr>
+<tr><td>11. Statewide launch</td><td>Department</td><td>Circular to all DIETs and colleges, orientation for district officers, employer outreach.</td><td>Portal open statewide</td></tr>
+<tr><td>12. Maintenance</td><td>Technosys</td><td>Bug fixes, regular updates, uptime monitoring, data refresh and help desk support.</td><td>Monthly service report</td></tr>
+</tbody></table>
+</section>
+
+<section id="student"><h2>2. Student journey: from first login to a recorded placement</h2>
+<p class="who">Actors: student, portal, DIET nodal officer, employer</p>
+<p class="maplabel">Process map</p><div class="mapbox" data-f="student"></div>
+<p class="maplabel">Step details</p>
+<table class="stack"><thead><tr><th>Step</th><th>Who</th><th>What happens</th><th>Output</th></tr></thead><tbody>
+<tr><td>1. Log in with OTP</td><td>Student</td><td>Enters D.El.Ed enrolment number and mobile number, then the OTP sent by SMS. No Aadhaar needed.</td><td>Account created</td></tr>
+<tr><td>2. Record found?</td><td>Portal</td><td>Checks the enrolment number against the student master. If found, name, DIET/college, batch and results fill in automatically. If not, the student registers manually and uploads documents.</td><td>Pre-filled or manual profile</td></tr>
+<tr><td>3. Complete profile</td><td>Student</td><td>Adds subjects, languages, preferred districts, TET status, skills, photo and resume, and gives consent to share the profile with employers.</td><td>Profile submitted for verification</td></tr>
+<tr><td>4. Verify profile</td><td>DIET nodal</td><td>Checks the profile against admission and result records. If something doesn't match, returns it with a remark and the student corrects it (back to step 3).</td><td>Verified badge</td></tr>
+<tr><td>5. Job alerts</td><td>Portal</td><td>Sends SMS/WhatsApp alerts for jobs that match the student's district, subjects and eligibility.</td><td>Relevant jobs reach the student</td></tr>
+<tr><td>6. Apply</td><td>Student</td><td>Searches or opens an alert and applies in one click; the verified profile goes to the employer.</td><td>Application submitted</td></tr>
+<tr><td>7. Interview</td><td>Employer</td><td>Shortlists the student and sets an interview; the portal sends date, time and place.</td><td>Interview scheduled</td></tr>
+<tr><td>8. Offer?</td><td>Employer</td><td>Employer records an offer or a rejection. If rejected, the student is told and keeps applying elsewhere.</td><td>Offer or closure</td></tr>
+<tr><td>9. Confirm joining</td><td>Student</td><td>Accepts the offer and confirms the joining date on the portal.</td><td>Joining confirmed</td></tr>
+<tr><td>10. Placement recorded</td><td>Portal</td><td>Placement is logged against the student, DIET and district and shows on dashboards.</td><td>Placement data</td></tr>
+</tbody></table>
+</section>
+
+<section id="employer"><h2>3. Employer journey: only verified employers can post jobs</h2>
+<p class="who">Actors: employer, portal, district officer, SCERT admin</p>
+<p class="maplabel">Process map</p><div class="mapbox" data-f="employer"></div>
+<p class="maplabel">Step details</p>
+<table class="stack"><thead><tr><th>Step</th><th>Who</th><th>What happens</th><th>Output</th></tr></thead><tbody>
+<tr><td>1. Register</td><td>Employer</td><td>Schools register with their UDISE code; NGOs with Darpan ID; companies with CIN or GST. Contact person verifies by OTP.</td><td>Registration request</td></tr>
+<tr><td>2. ID check</td><td>Portal</td><td>Automatically checks the UDISE code or ID. Invalid IDs are rejected with the reason shown.</td><td>Valid request goes to district</td></tr>
+<tr><td>3. Approve employer</td><td>District officer</td><td>Confirms the employer is genuine and active. If not approved, the employer gets the reason.</td><td>Approved employer</td></tr>
+<tr><td>4. Post job</td><td>Employer</td><td>Enters role, salary range (mandatory), location, eligibility, number of posts and last date.</td><td>Job post submitted</td></tr>
+<tr><td>5. Moderate post</td><td>SCERT admin</td><td>Checks for unrealistic pay, fees charged to candidates or misleading text. Flagged posts go back for editing. Employers with a clean record can be auto-approved.</td><td>Approved post</td></tr>
+<tr><td>6. Publish & alert</td><td>Portal</td><td>Job goes live and matching students are alerted.</td><td>Applications start</td></tr>
+<tr><td>7. Shortlist & interview</td><td>Employer</td><td>Filters applicants by verification, TET, subjects and language; shortlists and schedules interviews.</td><td>Interviews held</td></tr>
+<tr><td>8. Record outcome</td><td>Employer</td><td>Marks each candidate as hired or not hired.</td><td>Outcomes recorded</td></tr>
+<tr><td>9. Job closed</td><td>Portal</td><td>Job closes when filled or past its last date; results feed the dashboards.</td><td>Closed job; updated data</td></tr>
+</tbody></table>
+</section>
+
+<section id="diet"><h2>4. DIET verification and placement drives</h2>
+<p class="who">Actors: portal, DIET nodal officer, student, employer</p>
+<p class="maplabel">Process map</p><div class="mapbox" data-f="diet"></div>
+<p class="maplabel">Step details</p>
+<table class="stack"><thead><tr><th>Step</th><th>Who</th><th>What happens</th><th>Output</th></tr></thead><tbody>
+<tr><td>1. Master sync</td><td>Portal</td><td>Student records and results are refreshed after each semester or result cycle.</td><td>Up-to-date student data</td></tr>
+<tr><td>2. Verify profiles</td><td>DIET nodal</td><td>Works through the queue of submitted profiles, in bulk where records match. Mismatches go back to the student.</td><td>Verified or returned profiles</td></tr>
+<tr><td>3. Correct & resubmit</td><td>Student</td><td>Fixes the issue noted by the DIET and resubmits.</td><td>Corrected profile</td></tr>
+<tr><td>4. Profiles verified</td><td>Portal</td><td>Badge appears; profile is visible to employers.</td><td>Verified pool of candidates</td></tr>
+<tr><td>5. Plan drive</td><td>DIET nodal</td><td>Sets a date and venue for a placement drive and invites employers in the area.</td><td>Drive announced</td></tr>
+<tr><td>6. Employers register</td><td>Employer</td><td>Verified employers sign up for the drive and list the roles they're hiring for.</td><td>Employer list</td></tr>
+<tr><td>7. Students register</td><td>Student</td><td>Verified students sign up for the drive.</td><td>Student list</td></tr>
+<tr><td>8. Run drive</td><td>DIET nodal</td><td>Interviews happen on the day; offers and results are entered on the portal on the spot.</td><td>Recorded offers</td></tr>
+<tr><td>9. Placement report</td><td>Portal</td><td>Report for the DIET and SCERT showing students placed, employers and pay offered.</td><td>DIET placement report</td></tr>
+</tbody></table>
+</section>
+
+<section id="admin"><h2>5. Admin, analytics and grievances</h2>
+<p class="who">Actors: student or employer, portal, district officer, SCERT admin</p>
+<p class="maplabel">Process map</p><div class="mapbox" data-f="admin"></div>
+<p class="maplabel">Step details</p>
+<table class="stack"><thead><tr><th>Step</th><th>Who</th><th>What happens</th><th>Output</th></tr></thead><tbody>
+<tr><td>1. Raise complaint</td><td>Student / employer</td><td>Reports a fake job, unpaid salary, harassment, fees demanded, or wrong data.</td><td>Complaint submitted</td></tr>
+<tr><td>2. Ticket created</td><td>Portal</td><td>Gives a ticket ID by SMS and logs the complaint.</td><td>Ticket ID</td></tr>
+<tr><td>3. Triage</td><td>SCERT admin</td><td>Sets severity and assigns it. Simple data errors are fixed directly by the admin; complaints about employers go to the district.</td><td>Assigned ticket</td></tr>
+<tr><td>4. Investigate</td><td>District officer</td><td>Contacts both sides and checks the facts.</td><td>Finding</td></tr>
+<tr><td>5. Take action</td><td>District officer</td><td>Warns, suspends or clears the employer; removes the job post if needed.</td><td>Action recorded</td></tr>
+<tr><td>6. Notify & close</td><td>Portal</td><td>Tells the complainant the outcome and closes the ticket. Unresolved tickets escalate to the SCERT nodal officer.</td><td>Closed ticket</td></tr>
+<tr><td>7. Monthly refresh</td><td>Portal</td><td>Updates master data, results and placements.</td><td>Current data</td></tr>
+<tr><td>8. Review dashboard</td><td>SCERT admin</td><td>Looks at registrations, verification, applications, hires, salary and time to hire, by DIET, district and batch.</td><td>Issues and priorities spotted</td></tr>
+<tr><td>9. Monthly MIS</td><td>SCERT admin</td><td>Sends a summary to the department with action points for low-performing DIETs and districts.</td><td>MIS report</td></tr>
+</tbody></table>
+</section>
+
+<section id="controls"><h2>Controls that keep the portal trustworthy</h2>
+<table class="stack"><thead><tr><th>Control</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>UDISE+ / ID check</td><td>Stops fake employers from posting jobs.</td></tr>
+<tr><td>Mandatory salary range</td><td>Discourages exploitative pay and lets students compare offers.</td></tr>
+<tr><td>DIET verification</td><td>Employers can trust qualifications without checking documents themselves.</td></tr>
+<tr><td>Report button & tickets</td><td>Every complaint has an owner and an outcome.</td></tr>
+<tr><td>Consent & data minimisation</td><td>Meets the DPDP Act; students control who sees their profile.</td></tr>
+<tr><td>Joining confirmation</td><td>Makes placement numbers reliable enough to report.</td></tr>
+<tr><td>Code and data ownership</td><td>The department is not locked in to one vendor.</td></tr>
+</tbody></table>
+</section>
+</main>
+
+<style>footer{margin-top:30px;border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mute);font-size:14px}</style>
+<footer><div class="wrap">Draft for discussion. Rules such as the documents accepted for employers and the escalation path should be confirmed with SCERT before the SRS is written.</div></footer>
+<script>
+{
+const F=[
+{id:"build",title:"1. Building the portal",lanes:["SCERT / department","Technosys","DIETs","Auditor / NIC"],
+steps:[[0,"Approval & GO"],[0,"Data MoUs & work order"],[1,"Discovery"],[1,"SRS & design"],[0,"SRS sign-off",1,"No → step 4"],[1,"Build & data load"],[2,"Testing & UAT",1,"Fail → step 6"],[3,"Security audit",1,"Issues → step 6"],[3,"Hosting & domain"],[2,"Pilot districts"],[0,"Statewide launch"],[1,"Maintenance",2]]},
+{id:"student",title:"2. Student journey",lanes:["Student","Portal","DIET nodal","Employer"],
+steps:[[0,"Log in with OTP"],[1,"Record found?",1,"No → self-register"],[0,"Complete profile"],[2,"Verify profile",1,"No → step 3"],[1,"Job alerts"],[0,"Apply"],[3,"Interview"],[3,"Offer?",1,"No → student told"],[0,"Confirm joining"],[1,"Placement recorded",2]]},
+{id:"employer",title:"3. Employer journey",lanes:["Employer","Portal","District officer","SCERT admin"],
+steps:[[0,"Register"],[1,"ID check",1,"Invalid → rejected"],[2,"Approve employer",1,"No → reason sent"],[0,"Post job"],[3,"Moderate post",1,"Flagged → edit"],[1,"Publish & alert"],[0,"Shortlist & interview"],[0,"Record outcome"],[1,"Job closed",2]]},
+{id:"diet",title:"4. DIET verification & placement drives",lanes:["Portal","DIET nodal","Student","Employer"],
+steps:[[0,"Master sync"],[1,"Verify profiles",1,"Mismatch → step 3"],[2,"Correct & resubmit"],[0,"Profiles verified"],[1,"Plan drive"],[3,"Employers register"],[2,"Students register"],[1,"Run drive"],[0,"Placement report",2]]},
+{id:"admin",title:"5. Admin, analytics & grievances",lanes:["Student / employer","Portal","District officer","SCERT admin"],
+steps:[[0,"Raise complaint"],[1,"Ticket created"],[3,"Triage",1,"Data error → admin fixes"],[2,"Investigate"],[2,"Take action"],[1,"Notify & close"],[1,"Monthly refresh"],[3,"Review dashboard"],[3,"Monthly MIS",2]]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+F.forEach(f=>{const box=document.querySelector(`.mapbox[data-f="${f.id}"]`);if(!box)return;
+  const n=f.steps.length;
+  const bg=f.lanes.map((l,i)=>`<div class="lane" style="grid-row:${i+1}">${esc(l)}</div><div class="cell ${i%2?"row-b":"row-a"}" style="grid-row:${i+1};grid-column:2/-1"></div>`).join("");
+  const cards=f.steps.map(([lane,t,k=0,no=""],i)=>`<div class="step${k==1?" dec":""}${k==2?" end":""}" style="grid-row:${lane+1};grid-column:${i+2}"><span class="n">${i+1}</span>${esc(t)}${no?`<span class="no">${esc(no)}</span>`:""}</div>`).join("");
+  box.innerHTML=`<div class="mapwrap"><div class="scroll"><div class="map" style="grid-template-columns:150px repeat(${n},minmax(118px,1fr));min-width:${150+n*118}px">${bg}${cards}<svg class="links" aria-hidden="true"></svg></div></div></div>`;});
+function draw(map){
+  const svg=map.querySelector("svg.links"),R=map.getBoundingClientRect();
+  const cs=[...map.querySelectorAll(".step")].map(e=>e.getBoundingClientRect());
+  let p="";
+  for(let i=0;i<cs.length-1;i++){const a=cs[i],b=cs[i+1];
+    const x1=a.right-R.left,y1=a.top+a.height/2-R.top,x2=b.left-R.left,y2=b.top+b.height/2-R.top,mx=(x1+x2)/2;
+    p+=`<path d="M${x1} ${y1} H${mx} V${y2} H${x2-1}" marker-end="url(#ah)"/>`;}
+  svg.innerHTML=`<defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8z" style="fill:#0b0d0f;stroke:none"/></marker></defs>`+p;
+}
+const ro=new ResizeObserver(es=>es.forEach(e=>draw(e.target)));
+document.querySelectorAll(".map").forEach(m=>ro.observe(m));
+}
+</script>
+</body>
+</html>
